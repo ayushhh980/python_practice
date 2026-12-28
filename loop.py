@@ -53,9 +53,26 @@
 #     i+=1
 
 
-list = ["apple","mango","carrot"]
+# list = ["apple","mango","carrot"]
 
-for i in list:
-    print(i)
+# for i in list:
+#     print(i)
+# else:
+#     print("work done")
+
+
+# list = [1,4,9,16,25,36,49,64,81,100]
+
+# for i in list:
+#     print(i)
+
+tuple = (1,4,9,16,25,36,49,64,81,100)
+
+x = int(input("enter the number : "))
+
+for i in tuple:
+    if(i == x):
+        print("number found",x)
+        break
 else:
-    print("work done")
+    print("not found")
