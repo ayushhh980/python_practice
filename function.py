@@ -9,10 +9,16 @@
 # print("your name is : " , n)
 
 
-def add():
-    num1 = int(input("enter num1 : "))
-    num2 = int(input("enter num2 : "))
+# def add():
+#     num1 = int(input("enter num1 : "))
+#     num2 = int(input("enter num2 : "))
 
-    result = num1+num2
-    print("result is : ",result)
-add()
+#     result = num1+num2
+#     print("result is : ",result)
+# add()
+
+
+def sqr():
+    num = int(input("enter number : "))
+    print("square is " ,num*num)
+sqr()
