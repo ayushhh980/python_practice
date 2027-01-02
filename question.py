@@ -22,11 +22,11 @@
 # print(count)
 
 
-num = 10
+num = 69
 count = 0
 n = int(input("enter number "))
 count += 1
-
+///
 while n != num:
     
     if(n>num):
