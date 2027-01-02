@@ -18,7 +18,16 @@
 # add()
 
 
-def sqr():
+# def sqr():
+#     num = int(input("enter number : "))
+#     print("square is " ,num*num)
+# sqr()
+
+
+def OE():
     num = int(input("enter number : "))
-    print("square is " ,num*num)
-sqr()
+    if(num%2 == 0):
+        print("even number")
+    else:
+        print("odd number")
+OE()
